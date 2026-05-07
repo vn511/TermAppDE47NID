@@ -1,0 +1,24 @@
+<html>
+<!-- Sitemap 1.0 -->
+<object type="text/site properties">
+  <param name="FrameName" value="right">
+  <param name="SiteType" value="toc">
+  <param name="Window Styles" value="0x800022">
+  <param name="ExWindow Styles" value="0x100">
+</object>
+<ul>
+  <li><object type="text/sitemap">
+    <param name="Name" value="Introduction">
+  </object>
+  <ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Overview">
+      <param name="Local" value="Overview.htm">
+    </object>
+    </ul>
+</ul>
+    <li><object type="text/sitemap">
+      <param name="Name" value="Release Note">
+      <param name="Local" value="ReleaseNote.htm">
+    </object>    
+</html>

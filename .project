@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectDescription>
+	<name>TermAppDE47NID</name>
+	<comment></comment>
+	<projects>
+	</projects>
+	<buildSpec>
+		<buildCommand>
+			<name>SPSProjectConfigDB2SQL.SPSBuilder</name>
+			<arguments>
+				<dictionary>
+					<key>Log</key>
+					<value>C:\SVN\TermAppDE47NID\TermAppDE47NID_v1.0001_0000.log</value>
+				</dictionary>
+				<dictionary>
+					<key>SQL</key>
+					<value>C:\SVN\TermAppDE47NID\source\sql\TermAppDE47NID_v1.0001_0000_data.sql</value>
+				</dictionary>
+				<dictionary>
+					<key>XML</key>
+					<value>C:\SVN\TermAppDE47NID\TermAppDE47NID_v1.0001_0000.xml</value>
+				</dictionary>
+			</arguments>
+		</buildCommand>
+		<buildCommand>
+			<name>org.python.pydev.PyDevBuilder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+		<buildCommand>
+			<name>org.eclipse.jdt.core.javabuilder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+	</buildSpec>
+	<natures>
+		<nature>org.eclipse.jdt.core.javanature</nature>
+		<nature>org.python.pydev.pythonNature</nature>
+	</natures>
+</projectDescription>

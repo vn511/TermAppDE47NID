@@ -1,0 +1,21 @@
+[OPTIONS]
+Compiled File=dg_mapmid.chm
+Title=MAP MID NID
+Contents File=dg_mapmid.hhc
+Default topic=Title.htm
+Default Window=NewWindow
+Error log file=
+Display compile progress=No
+Display compile notes=No
+Full-text search=Yes
+Auto Index=No
+Enhanced decompilation=No
+Flat=No
+
+[WINDOWS]
+NewWindow="AP MAP MID NID","dg_mapmid.hhc","","","",,,,,0x420,0,0x200e,[100,100,1000,800],0x0,0x0,,0,0,0
+
+[FILES]
+Overview.htm
+Title.htm
+ReleaseNote.htm

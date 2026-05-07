@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" path="source/java"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-1.6"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/xml-apis.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/activation.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/allaire_wddx.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/asm-3.1.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/comm.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/commons-logging.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/db2jcc.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/db2jcc_license_cu.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/dom4j-1.6.1.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/iaik_jce.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/iaik_ssl.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/jaxb1-impl.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/jaxb-api.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/jaxb-impl.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/jaxb-xjc.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/jaxen-1.1-beta-6.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/JSQLConnect.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/jsr173_1.0_api.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/junit.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/kspwc.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/log4j-1.2.14.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/mail.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/mina-core-1.1.7.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/org.eclipse.core.commands.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/org.eclipse.equinox.common.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/org.eclipse.equinox.preferences.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/org.eclipse.equinox.registry.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/org.eclipse.jface.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/org.eclipse.jface.text.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/pool.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/psbase.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/psdb2.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/psoracle.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/psresource.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/pssqlserver.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/psutil.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/quartz-all-1.5.2.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/slf4j-api-1.5.6.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/slf4j-log4j12-1.5.6.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/swt.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/vsi.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/w3c_http.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/lib/xercesImpl.jar"/>
+	<classpathentry kind="lib" path="C:/Program Files/Postilion/realtime/java/classes" sourcepath="/CNIAS2805"/>
+	<classpathentry kind="output" path="build/classes"/>
+</classpath>
